@@ -1,0 +1,1 @@
+Telemetry is used to store as much verbose sensor data as we collect, as much of it as we can, on the SD card.  Useful for post-flight processing and testing changes on the ground, not in flight.
